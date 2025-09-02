@@ -1,0 +1,13 @@
+body{
+    background: rgba(0, 0, 0, 0.478);
+}
+
+.msg{
+    margin-top: 50px;
+    font-size: 1rem;
+    font-weight: 900;
+    transition: .3s ease-in-out;
+}
+.msg:hover{
+    transform: translateX(-10px);
+}
